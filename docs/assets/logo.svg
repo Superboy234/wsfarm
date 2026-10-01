@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#122038"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+    <linearGradient id="wing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="none" stroke="#1e2c46" stroke-width="3"/>
+
+  <!-- network globe -->
+  <circle cx="256" cy="250" r="132" fill="none" stroke="#1e3a5f" stroke-width="6"/>
+  <ellipse cx="256" cy="250" rx="132" ry="52" fill="none" stroke="#1e3a5f" stroke-width="5"/>
+  <ellipse cx="256" cy="250" rx="52" ry="132" fill="none" stroke="#1e3a5f" stroke-width="5"/>
+  <line x1="124" y1="250" x2="388" y2="250" stroke="#1e3a5f" stroke-width="5"/>
+
+  <!-- nodes -->
+  <circle cx="150" cy="196" r="12" fill="url(#accent)"/>
+  <circle cx="362" cy="196" r="12" fill="url(#accent)"/>
+  <circle cx="256" cy="352" r="12" fill="url(#accent)"/>
+  <circle cx="256" cy="128" r="9" fill="#67e8f9"/>
+
+  <!-- pelican body / shield mark -->
+  <path d="M256 150
+           C 300 150 330 176 336 214
+           C 342 250 330 286 300 306
+           C 284 316 268 320 256 320
+           C 244 320 228 316 212 306
+           C 182 286 170 250 176 214
+           C 182 176 212 150 256 150 Z"
+        fill="none" stroke="url(#wing)" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M256 150 C 256 150 244 132 224 130 C 240 122 258 128 256 150 Z" fill="#67e8f9"/>
+  <path d="M256 196 l 34 60 h -68 z" fill="url(#accent)" opacity="0.92"/>
+  <circle cx="256" cy="264" r="12" fill="#0b1220" stroke="#67e8f9" stroke-width="6"/>
+
+  <text x="256" y="452" text-anchor="middle" font-family="ui-monospace, Menlo, monospace"
+        font-size="46" font-weight="700" fill="#e6edf7" letter-spacing="2">WSFARM</text>
+</svg>
