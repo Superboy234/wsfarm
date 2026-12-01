@@ -14,6 +14,10 @@ env/
 # Secrets & local data
 accounts.json
 proxies.txt
+exported_proxies.txt
+ip_purity_cache.json
+last_purity_report*.json
+*.log
 .env
 *.local
 
@@ -25,3 +29,9 @@ Thumbs.db
 
 # Playwright
 .playwright/
+
+# Local optional solver artifacts & scratch space
+models/
+Solver-*/
+.tmp/
+.pwtmp/

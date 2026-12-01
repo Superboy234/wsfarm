@@ -1,6 +1,10 @@
-# One proxy per line, format: http://user:pass@ip:port
-# Copy this file to proxies.txt and fill in your own residential proxies.
+# One proxy per line. Supported formats:
+#   http://user:pass@ip:port
+#   ip:port:user:pass
+#   user:pass:host:port   (auto-uses socks5:// for port 1080 or socks* hosts)
+#   socks5://user:pass@host:1080
+# Copy this file to proxies.txt and fill in your own proxies.
 # Example:
 # http://user:pass@1.2.3.4:8000
-# http://user:pass@5.6.7.8:8000
-# socks5://user:pass@9.10.11.12:1080
+# 5.6.7.8:8000:user:pass
+# account:password:example.socks.host:1080
