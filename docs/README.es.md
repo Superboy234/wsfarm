@@ -78,7 +78,7 @@ resuelto. Salida de detección en vivo:
 ## Instalación
 
 ```bash
-git clone https://github.com/0xgetz/wsfarm.git
+git clone https://github.com/Superboy234/wsfarm.git
 cd wsfarm
 bash install.sh
 ```

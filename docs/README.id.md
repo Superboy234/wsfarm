@@ -77,7 +77,7 @@ token hasil solver. Contoh hasil deteksi langsung:
 ## Instalasi
 
 ```bash
-git clone https://github.com/0xgetz/wsfarm.git
+git clone https://github.com/Superboy234/wsfarm.git
 cd wsfarm
 bash install.sh
 ```

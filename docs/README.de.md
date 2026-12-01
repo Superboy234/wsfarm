@@ -79,7 +79,7 @@ gelöstes Token injiziert. Live-Erkennungsausgabe:
 ## Installation
 
 ```bash
-git clone https://github.com/0xgetz/wsfarm.git
+git clone https://github.com/Superboy234/wsfarm.git
 cd wsfarm
 bash install.sh
 ```

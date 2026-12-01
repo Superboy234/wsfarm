@@ -1,4 +1,6 @@
 playwright>=1.44.0
 requests>=2.31.0
-# optional, only for the free local audio solver (CAPTCHA_AUDIO=1):
+# optional, required if using socks4:// or socks5:// proxies with test_proxies.py:
+# PySocks>=1.7.1
+# optional, only for the local audio solver (CAPTCHA_AUDIO=1):
 # faster-whisper>=1.0.0

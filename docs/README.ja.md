@@ -78,7 +78,7 @@ WSFarm には、ウィジェットを検出して解決済みトークンを注�
 ## インストール
 
 ```bash
-git clone https://github.com/0xgetz/wsfarm.git
+git clone https://github.com/Superboy234/wsfarm.git
 cd wsfarm
 bash install.sh
 ```

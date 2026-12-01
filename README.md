@@ -81,17 +81,26 @@ solved token. Live detection output:
 ## Installation
 
 ```bash
-git clone https://github.com/0xgetz/wsfarm.git
+git clone https://github.com/Superboy234/wsfarm.git
 cd wsfarm
 bash install.sh
 ```
 
-Or manually:
+Or manually (Linux / macOS):
 
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 python -m playwright install --with-deps chromium
+```
+
+Windows (PowerShell):
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python -m playwright install chromium
 ```
 
 ## Usage
@@ -118,10 +127,12 @@ CAPTCHA_MANUAL=1 python webshare_farm.py --count 5 --out accounts.json
 | Flag | Default | Description |
 |---|---|---|
 | `--count` | `5` | number of accounts to create |
-| `--out` | `accounts.json` | output JSON file |
-| `--start-at` | `1` | starting index for numbering |
+| `--out` | `accounts.json` | output JSON file (loads and appends to existing records) |
+| `--start-at` | auto (`last n + 1`, or `1`) | starting index for numbering |
 
 ### Environment variables
+
+Variables can be exported in the shell or placed in a local `.env` file in the project root (shell values take precedence).
 
 | Var | Default | Description |
 |---|---|---|
